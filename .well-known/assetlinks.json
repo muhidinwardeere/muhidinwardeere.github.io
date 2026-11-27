@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.muhidinwardeere.twa",
+    "sha256_cert_fingerprints": ["2F:0B:04:5B:D1:AB:FA:B5:20:0B:70:89:BB:3D:89:7D:18:A3:AA:C9:3B:12:89:05:AC:FE:71:44:2B:C5:A0:8E"]
+  }
+}]
